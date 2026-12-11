@@ -33,7 +33,8 @@ longos períodos de tempo.
 
 - Pedir comida aos outros
 
-- Fazer perguntas sem ouvir a resposta
+- Platinar o resident evil 4 remake quando não tenho nada para fazer
+   
 
 ## my equipment
 <div align="center">
